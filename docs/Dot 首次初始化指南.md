@@ -263,3 +263,7 @@
 ```
 
 用户后来指出错误时，在本次获准整理的范围内修正相关内容，重新核对并提供更新后的交接包。已经下载的旧副本不会随之更新，提醒用户改用新包。
+
+---
+
+Dot Continuity v0.1.0 · © 2026 Irene02 · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)

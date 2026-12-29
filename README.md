@@ -8,13 +8,13 @@
 
 Dot Continuity 帮你把交流习惯、共同经历、重要决定和手头进展整理成一份由你保存的档案。换号后，新 Dot 可以查阅这些记忆，也可以继续定期整理。
 
-**[首次使用](#首次使用)** · **[已有记忆系统换号](#已有记忆系统换号)** · **[已有记忆系统升级](#已有记忆系统升级)** · [测试结果](#实际测试结果)
+**[首次使用](#首次使用)** · **[已有记忆系统换号](#已有记忆系统换号)** · **[已有记忆系统升级](#已有记忆系统升级)** · [测试结果](#实际测试结果) · [版本下载](https://github.com/Mioyer/Dot-Continuity/releases)
 
 ## 快速开始
 
 ### 首次使用
 
-**[↓ 下载通用包（v0.1.2 · ZIP）](downloads/Dot-Continuity.zip?raw=1)**
+**[↓ 下载通用包（v0.1.2 · ZIP）](https://github.com/Mioyer/Dot-Continuity/releases/download/v0.1.2/Dot-Continuity.zip)**
 
 在**原账号**的 Dot 主私聊中上传 `Dot-Continuity.zip`，不用解压。选下面一段话，和附件一起发送。
 
@@ -84,7 +84,7 @@ Dot 会整理一份交接包，保留原有设置和日程。如果有不想带�
 
 ### 已有记忆系统升级
 
-**[↓ 下载通用包（v0.1.2 · ZIP）](downloads/Dot-Continuity.zip?raw=1)**
+**[↓ 下载通用包（v0.1.2 · ZIP）](https://github.com/Mioyer/Dot-Continuity/releases/download/v0.1.2/Dot-Continuity.zip)**
 
 把 `Dot-Continuity.zip` 和下面这句话一起发到**当前 Dot 的主私聊**。如果刚换过号，发给已经接手的新 Dot 即可。
 
